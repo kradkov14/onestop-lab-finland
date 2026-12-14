@@ -1,0 +1,33 @@
+---
+title: "Aineistot"
+intro: "Hyödyllisiä linkkejä ja aineistoja Living Labilta ja OneSTOP-hankkeelta."
+sections:
+  - title: "OneSTOP-hanke"
+    items:
+      - title: "OneSTOP-verkkosivusto"
+        description: "Hankkeen uutiset, tulokset ja raportit (englanniksi)."
+        link: "https://onestop-project.eu"
+        file: ""
+      - title: "OneSTOP Living Labit"
+        description: "Kaikki viisi Living Labia kartalla."
+        link: "https://onestop-project.eu/living-labs"
+        file: ""
+      - title: "OneSTOP-uutiskirjeet"
+        description: "Lue hankkeen uutiskirjeitä."
+        link: "https://onestop-project.eu/newsletters"
+        file: ""
+      - title: "Hankkeen materiaalit"
+        description: "Esitteitä, julisteita ja muuta OneSTOP-materiaalia."
+        link: "https://onestop-project.eu/project-materials"
+        file: ""
+  - title: "Ilmoita vieraslajeista"
+    items:
+      - title: "PlantAlert-sovellus"
+        description: "Auta tunnistamaan vieraskasveja puhelimellasi."
+        link: "https://onestop-project.eu/news/spot-scan-survey-help-identify-invasive-plants-future"
+        file: ""
+      - title: "iNaturalist"
+        description: "Ilmoita ja tunnista näkemäsi kasvit ja eläimet."
+        link: "https://www.inaturalist.org"
+        file: ""
+---
